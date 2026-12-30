@@ -63,7 +63,7 @@ until `rayfin up` has run.
 ## MCP & Plugins Configuration
 
 - **Fabric App pane:** run `/tui fullscreen` then `/fabric-app-pane C:\Users\alisa\DS-ML-DL\Fabric-Apps-Projects\apps` at session start — CLAUDE.md instructs you to run these manually at session start
-- **skills-for-fabric v0.3.19:** `powerbi-authoring` and `fabric-skills` plugins loaded at user scope; both MCP servers connect at session start
+- **skills-for-fabric v0.3.27:** `powerbi-authoring` and `fabric-skills` plugins loaded at user scope; both MCP servers connect at session start
 - **Session startup checklist:**
   - Run `/tui fullscreen` and `/fabric-app-pane` manually at session start
   - F2 capacity must be running before `rayfin up` or `npx rayfin up db apply`
