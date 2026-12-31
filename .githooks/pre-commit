@@ -4,7 +4,7 @@
 # Block rayfin runtime files and env files at any depth.
 RAYFIN_PAT='(^|/)rayfin/\.temp/|(^|/)rayfin/\.deployments\.json$'
 ENV_PAT='(^|/)\.env(\.[^/]*)?$'
-staged=$(git diff --cached --name-only --diff-filter=ACMR)
+staged=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMR)
 rayfin_hits=$(echo "$staged" | grep -E "$RAYFIN_PAT")
 env_hits=$(echo "$staged" | grep -E "$ENV_PAT" | grep -vE '\.env\.example$')
 if [ -n "$rayfin_hits" ] || [ -n "$env_hits" ]; then
